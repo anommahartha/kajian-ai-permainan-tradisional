@@ -1,0 +1,37 @@
+Ref,Studi,Kategori,Validasi ahli,Kelompok kontrol,Effect size,Izin/etika,Baseline (studi AI)
+3,Roostin (2025),Digital,Ya,Ya,Tidak,Tidak,–
+4,Salimi (2023),Digital,Ya,Tidak,Tidak,Tidak,–
+5,Muharram (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+13,Yasin (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+14,Priskila (2023),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+15,Nabila (2024),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+16,Utomo (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+17,Roseandree (2026),AI,Tidak,Tidak,"d = −0,87",Tidak,"Agen acak, MCTS, minimax"
+18,Suyahman (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+19,Nalendra (2026),AI,Tidak,Tidak,Tidak,Izin kepala sekolah dan guru,Tidak
+20,Hastuti (2026),AI,Tidak,Tidak,Tidak,Tidak,Agen berbasis aturan
+21,Primrose (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+22,Darmawan (2025),AR/VR,Tidak,Ya,"Partial η² 0,3",Tidak,–
+23,Falah (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
+24,Faisal (2026),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+25,al. (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
+26,Putri (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
+27,Astutik (2023),AR/VR,Ya,Tidak,Tidak,Tidak,–
+28,Sinaga (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
+29,Mashudi (2022),Digital,Tidak,Tidak,Tidak,Tidak,–
+30,Yasa (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
+31,Maesaroh (2025),Digital,Ya,Tidak,Tidak,Tidak,–
+32,Ramadaniati (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
+33,Hartoko (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+34,Bukian (2026),Digital,Tidak,Tidak,Tidak,Persetujuan orang tua,–
+35,Rahmadani (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+36,Kurniawati (2026),Digital,Ya,Ya,Tidak,Tidak,–
+37,Mudjid (2022),Digital,Ya,Tidak,Tidak,Tidak,–
+38,Setiawan (2024),Digital,Tidak,Tidak,Tidak,Tidak,–
+39,Sucipto (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
+40,Prayoga (2022),Digital,Ya,Tidak,Tidak,Tidak,–
+41,Gifani (2023),Digital,Ya,Tidak,Tidak,Tidak,–
+42,Amani (2025),Digital,Ya,Tidak,Tidak,Tidak,–
+43,Amini (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
+44,Rahmat (2023),Digital,Tidak,Ya,Tidak,Tidak,–
+,Jumlah,,13/35,4/35,2/35,2/35,2/7

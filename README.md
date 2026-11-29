@@ -13,6 +13,7 @@ Berbasis Permainan Tradisional Indonesia*.
 | | `lampiran_kueri.csv` | Tabel S1: rekaman per kueri per basis data (total 9.991) |
 | | `saring.py` | Penggabungan duplikat (DOI, lalu judul ternormalkan), batas 2022–2026, dan penyaringan judul |
 | `korpus/` | `korpus_final.py`, `korpus_final.json` | Klasifikasi 35 artikel akhir (permainan, kategori teknologi, teknik, evaluasi) dari teks lengkap |
+| | `penilaian_mutu.csv` | Tabel S2: penilaian mutu bukti 35 studi (validasi ahli, kelompok kontrol, effect size, izin/etika, baseline AI) |
 | | `eval_full.json`, `stat_teks.json` | Hitungan platform, model pengembangan, dan cara evaluasi dari teks lengkap |
 | `gambar/` | `gambar.py`, `gambar1.png`, `gambar2.png` | Gambar 1 (alur seleksi) dan Gambar 2 (sebaran per tahun) |
 
