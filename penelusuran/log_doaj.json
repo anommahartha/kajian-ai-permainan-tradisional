@@ -1,0 +1,392 @@
+[
+ [
+  "permainan tradisional kecerdasan buatan",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional game android",
+  3,
+  3
+ ],
+ [
+  "game edukasi permainan tradisional",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional augmented reality",
+  0,
+  0
+ ],
+ [
+  "permainan tradisional virtual reality",
+  0,
+  0
+ ],
+ [
+  "congklak algoritma",
+  0,
+  0
+ ],
+ [
+  "dakon minimax",
+  0,
+  0
+ ],
+ [
+  "mancala artificial intelligence",
+  0,
+  0
+ ],
+ [
+  "congklak game",
+  17,
+  17
+ ],
+ [
+  "gobak sodor game",
+  11,
+  11
+ ],
+ [
+  "engklek game",
+  26,
+  26
+ ],
+ [
+  "egrang game",
+  4,
+  4
+ ],
+ [
+  "boy-boyan game",
+  1,
+  1
+ ],
+ [
+  "traditional game Indonesia artificial intelligence",
+  4,
+  4
+ ],
+ [
+  "Indonesian traditional games digital game",
+  1,
+  1
+ ],
+ [
+  "traditional games machine learning Indonesia",
+  3,
+  3
+ ],
+ [
+  "permainan tradisional pathfinding NPC",
+  0,
+  0
+ ],
+ [
+  "permainan tradisional fuzzy game",
+  0,
+  0
+ ],
+ [
+  "permainan tradisional algoritma A*",
+  null,
+  0
+ ],
+ [
+  "dam-daman minimax",
+  0,
+  0
+ ],
+ [
+  "macanan game algoritma",
+  0,
+  0
+ ],
+ [
+  "traditional board game AI Indonesia",
+  1,
+  1
+ ],
+ [
+  "cultural heritage game artificial intelligence Indonesia",
+  0,
+  0
+ ],
+ [
+  "pelestarian permainan tradisional digital",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional deep learning",
+  2,
+  2
+ ],
+ [
+  "permainan tradisional reinforcement learning",
+  1,
+  1
+ ],
+ [
+  "gamelan game",
+  5,
+  5
+ ],
+ [
+  "Bali traditional game",
+  3,
+  3
+ ],
+ [
+  "permainan tradisional Bali",
+  5,
+  5
+ ],
+ [
+  "traditional game finite state machine",
+  2,
+  2
+ ],
+ [
+  "lompat tali game",
+  0,
+  0
+ ],
+ [
+  "bentengan game",
+  4,
+  4
+ ],
+ [
+  "kelereng game android",
+  0,
+  0
+ ],
+ [
+  "permainan tradisional pose estimation",
+  0,
+  0
+ ],
+ [
+  "permainan tradisional computer vision",
+  0,
+  0
+ ],
+ [
+  "game congklak",
+  17,
+  17
+ ],
+ [
+  "game dakon",
+  7,
+  7
+ ],
+ [
+  "game macanan",
+  0,
+  0
+ ],
+ [
+  "game bentengan",
+  4,
+  4
+ ],
+ [
+  "game gasing",
+  5,
+  5
+ ],
+ [
+  "game kelereng",
+  2,
+  2
+ ],
+ [
+  "game lato-lato",
+  7,
+  7
+ ],
+ [
+  "game engklek android",
+  1,
+  1
+ ],
+ [
+  "game gobak sodor android",
+  0,
+  0
+ ],
+ [
+  "game egrang",
+  4,
+  4
+ ],
+ [
+  "game petak umpet",
+  1,
+  1
+ ],
+ [
+  "game ular tangga tradisional",
+  1,
+  1
+ ],
+ [
+  "alpha beta pruning permainan",
+  0,
+  0
+ ],
+ [
+  "algoritma minimax permainan papan",
+  0,
+  0
+ ],
+ [
+  "algoritma greedy congklak",
+  0,
+  0
+ ],
+ [
+  "NPC game edukasi budaya",
+  0,
+  0
+ ],
+ [
+  "game edukasi budaya nusantara kecerdasan buatan",
+  0,
+  0
+ ],
+ [
+  "game permainan tradisional unity",
+  0,
+  0
+ ],
+ [
+  "game permainan tradisional Nusantara",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional berbasis android",
+  3,
+  3
+ ],
+ [
+  "permainan tradisional berbasis augmented reality",
+  0,
+  0
+ ],
+ [
+  "gamifikasi permainan tradisional",
+  1,
+  1
+ ],
+ [
+  "game budaya Bali",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional Jawa game digital",
+  0,
+  0
+ ],
+ [
+  "game sepak takraw",
+  7,
+  7
+ ],
+ [
+  "game balap karung",
+  0,
+  0
+ ],
+ [
+  "game hompimpa",
+  1,
+  1
+ ],
+ [
+  "game pacu jalur",
+  2,
+  2
+ ],
+ [
+  "Monte Carlo tree search board game traditional",
+  4,
+  4
+ ],
+ [
+  "artificial intelligence Indonesian culture game",
+  0,
+  0
+ ],
+ [
+  "game edukasi permainan rakyat",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional gamifikasi kecerdasan buatan",
+  0,
+  0
+ ],
+ [
+  "folk game artificial intelligence",
+  0,
+  0
+ ],
+ [
+  "Indonesian traditional game reinforcement learning",
+  0,
+  0
+ ],
+ [
+  "mancala AlphaZero",
+  0,
+  0
+ ],
+ [
+  "congklak Monte Carlo tree search",
+  1,
+  1
+ ],
+ [
+  "permainan tradisional large language model",
+  0,
+  0
+ ],
+ [
+  "traditional game YOLO",
+  3,
+  3
+ ],
+ [
+  "game lompat tali",
+  0,
+  0
+ ],
+ [
+  "game boy-boyan",
+  1,
+  1
+ ],
+ [
+  "game setatak",
+  0,
+  0
+ ],
+ [
+  "game bagapit",
+  0,
+  0
+ ],
+ [
+  "game permainan tradisional Bali",
+  1,
+  1
+ ]
+]

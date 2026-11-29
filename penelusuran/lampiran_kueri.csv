@@ -1,0 +1,80 @@
+No,Kueri,Crossref,OpenAlex,Semantic Scholar,Garuda,DOAJ,arXiv
+1,permainan tradisional kecerdasan buatan,50,50,8,0,1,0
+2,permainan tradisional game android,50,50,17,3,3,0
+3,game edukasi permainan tradisional,50,50,50,5,1,0
+4,permainan tradisional augmented reality,50,50,16,10,0,0
+5,permainan tradisional virtual reality,50,50,5,2,0,0
+6,congklak algoritma,50,50,1,1,0,0
+7,dakon minimax,50,2,0,1,0,0
+8,mancala artificial intelligence,50,50,1,0,0,1
+9,congklak game,50,50,166,50,17,0
+10,gobak sodor game,50,50,110,34,11,0
+11,engklek game,50,50,193,50,26,0
+12,egrang game,50,50,46,13,4,0
+13,boy-boyan game,50,50,21,6,1,0
+14,traditional game Indonesia artificial intelligence,50,50,6,1,4,0
+15,Indonesian traditional games digital game,50,50,48,0,1,1
+16,traditional games machine learning Indonesia,50,50,1,0,3,0
+17,permainan tradisional pathfinding NPC,50,15,0,0,0,0
+18,permainan tradisional fuzzy game,50,50,0,0,0,0
+19,permainan tradisional algoritma A*,50,50,10,5,0,0
+20,dam-daman minimax,50,2,0,0,0,0
+21,macanan game algoritma,50,6,0,1,0,0
+22,traditional board game AI Indonesia,50,50,1,1,1,0
+23,cultural heritage game artificial intelligence Indonesia,50,50,5,0,0,0
+24,pelestarian permainan tradisional digital,50,50,52,4,1,0
+25,permainan tradisional deep learning,50,50,11,3,2,0
+26,permainan tradisional reinforcement learning,50,50,4,0,1,0
+27,gamelan game,50,50,15,7,5,0
+28,Bali traditional game,50,50,19,2,3,0
+29,permainan tradisional Bali,50,50,32,31,5,0
+30,traditional game finite state machine,50,50,22,0,2,4
+31,lompat tali game,50,50,23,5,0,0
+32,bentengan game,50,50,36,6,4,0
+33,kelereng game android,50,50,1,0,0,0
+34,permainan tradisional pose estimation,50,24,0,0,0,0
+35,permainan tradisional computer vision,50,50,2,1,0,0
+36,game congklak,50,50,166,50,17,0
+37,game dakon,50,50,50,23,7,0
+38,game macanan,50,50,0,3,0,0
+39,game bentengan,50,50,36,6,4,0
+40,game gasing,50,50,983,22,5,7
+41,game kelereng,50,50,17,0,2,0
+42,game lato-lato,50,50,15,0,7,0
+43,game engklek android,50,50,2,4,1,0
+44,game gobak sodor android,50,50,1,0,0,0
+45,game egrang,50,50,46,13,4,0
+46,game petak umpet,50,50,14,4,1,0
+47,game ular tangga tradisional,50,50,13,0,1,0
+48,alpha beta pruning permainan,50,21,9,11,0,0
+49,algoritma minimax permainan papan,50,25,3,1,0,0
+50,algoritma greedy congklak,50,7,0,0,0,0
+51,NPC game edukasi budaya,50,50,1,50,0,0
+52,game edukasi budaya nusantara kecerdasan buatan,50,50,0,0,0,0
+53,game permainan tradisional unity,50,50,15,0,0,0
+54,game permainan tradisional Nusantara,50,50,9,1,1,0
+55,permainan tradisional berbasis android,50,50,26,9,3,0
+56,permainan tradisional berbasis augmented reality,50,50,12,4,0,0
+57,gamifikasi permainan tradisional,50,50,21,0,1,0
+58,game budaya Bali,50,50,23,6,1,0
+59,permainan tradisional Jawa game digital,50,50,4,0,0,0
+60,game sepak takraw,50,50,40,10,7,0
+61,game balap karung,50,50,12,1,0,0
+62,game hompimpa,50,50,9,4,1,0
+63,game pacu jalur,50,50,2,1,2,0
+64,Monte Carlo tree search board game traditional,50,gagal,15,0,4,6
+65,artificial intelligence Indonesian culture game,50,gagal,4,0,0,0
+66,game edukasi permainan rakyat,50,gagal,5,0,1,0
+67,permainan tradisional gamifikasi kecerdasan buatan,50,gagal,0,0,0,0
+68,folk game artificial intelligence,50,gagal,3,0,0,5
+69,Indonesian traditional game reinforcement learning,50,gagal,5,0,0,0
+70,mancala AlphaZero,50,gagal,0,0,0,0
+71,congklak Monte Carlo tree search,50,gagal,1,0,1,0
+72,permainan tradisional large language model,50,gagal,2,0,0,0
+73,traditional game YOLO,50,gagal,24,0,3,2
+74,game lompat tali,50,gagal,23,5,0,0
+75,game boy-boyan,50,gagal,21,6,1,0
+76,game setatak,50,gagal,2,0,0,0
+77,game bagapit,50,gagal,3,1,0,0
+78,game permainan tradisional Bali,50,gagal,5,0,1,0
+,Total,3900,2852,2564,477,172,26

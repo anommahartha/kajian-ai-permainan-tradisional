@@ -1,0 +1,9 @@
+penelusuran/hasil_*.json
+penelusuran/gabung.json
+penelusuran/lolos_judul.json
+gambar/korpus_final.json
+gambar/stat_model.json
+*.pdf
+*.docx
+__pycache__/
+.DS_Store
