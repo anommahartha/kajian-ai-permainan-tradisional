@@ -3,6 +3,13 @@
 Data dan skrip pendukung untuk artikel kajian pustaka *Tren dan Tantangan Penerapan Kecerdasan Buatan pada Game
 Berbasis Permainan Tradisional Indonesia*.
 
+## Materi pendukung
+
+[`materi_pendukung/Materi_Pendukung_Kueri_Penelusuran.pdf`](materi_pendukung/Materi_Pendukung_Kueri_Penelusuran.pdf) (juga tersedia dalam format .docx):
+
+- **Tabel S1.** Daftar 78 kueri penelusuran dan jumlah rekaman per basis data, beserta filter dan batas hasil tiap API.
+- **Tabel S2.** Penilaian mutu bukti 35 studi: validasi ahli (beserta validatornya), kelompok kontrol, effect size, izin/etika, dan baseline untuk studi AI.
+
 ## Isi
 
 | Folder | Berkas | Keterangan |
@@ -35,4 +42,4 @@ Hasil penelusuran ulang dapat berbeda karena indeks basis data terus diperbarui.
 ## Yang tidak disertakan
 
 - PDF artikel dan abstrak hasil penelusuran (`hasil_*.json`, `gabung.json`), karena hak cipta milik penulis dan penerbit.
-- Naskah artikel, sampai proses review selesai.
+- Naskah artikel.

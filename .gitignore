@@ -7,3 +7,5 @@ gambar/stat_model.json
 *.docx
 __pycache__/
 .DS_Store
+!materi_pendukung/*.pdf
+!materi_pendukung/*.docx
