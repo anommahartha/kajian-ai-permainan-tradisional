@@ -1,37 +1,37 @@
-Ref,Studi,Kategori,Validasi ahli,Kelompok kontrol,Effect size,Izin/etika,Baseline (studi AI)
-3,Roostin (2025),Digital,Ya,Ya,Tidak,Tidak,–
-4,Salimi (2023),Digital,Ya,Tidak,Tidak,Tidak,–
-5,Muharram (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
-13,Yasin (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
-14,Priskila (2023),AI,Tidak,Tidak,Tidak,Tidak,Tidak
-15,Nabila (2024),AI,Tidak,Tidak,Tidak,Tidak,Tidak
-16,Utomo (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
-17,Roseandree (2026),AI,Tidak,Tidak,"d = −0,87",Tidak,"Agen acak, MCTS, minimax"
-18,Suyahman (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
-19,Nalendra (2026),AI,Tidak,Tidak,Tidak,Izin kepala sekolah dan guru,Tidak
-20,Hastuti (2026),AI,Tidak,Tidak,Tidak,Tidak,Agen berbasis aturan
-21,Primrose (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
-22,Darmawan (2025),AR/VR,Tidak,Ya,"Partial η² 0,3",Tidak,–
-23,Falah (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
-24,Faisal (2026),AR/VR,Tidak,Tidak,Tidak,Tidak,–
-25,al. (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
-26,Putri (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
-27,Astutik (2023),AR/VR,Ya,Tidak,Tidak,Tidak,–
-28,Sinaga (2025),AR/VR,Ya,Tidak,Tidak,Tidak,–
-29,Mashudi (2022),Digital,Tidak,Tidak,Tidak,Tidak,–
-30,Yasa (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
-31,Maesaroh (2025),Digital,Ya,Tidak,Tidak,Tidak,–
-32,Ramadaniati (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
-33,Hartoko (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
-34,Bukian (2026),Digital,Tidak,Tidak,Tidak,Persetujuan orang tua,–
-35,Rahmadani (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
-36,Kurniawati (2026),Digital,Ya,Ya,Tidak,Tidak,–
-37,Mudjid (2022),Digital,Ya,Tidak,Tidak,Tidak,–
-38,Setiawan (2024),Digital,Tidak,Tidak,Tidak,Tidak,–
-39,Sucipto (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
-40,Prayoga (2022),Digital,Ya,Tidak,Tidak,Tidak,–
-41,Gifani (2023),Digital,Ya,Tidak,Tidak,Tidak,–
-42,Amani (2025),Digital,Ya,Tidak,Tidak,Tidak,–
-43,Amini (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
-44,Rahmat (2023),Digital,Tidak,Ya,Tidak,Tidak,–
+Ref,Studi,Kategori,Validasi ahli (validator menurut teks artikel),Kelompok kontrol,Effect size,Izin/etika,Baseline (studi AI)
+3,Roostin (2025),Digital,"3 ahli media, 2 ahli materi, 2 praktisi PAUD (abstrak menyebut 3 validator)",Ya,Tidak,Tidak,–
+4,Salimi dkk. (2023),Digital,2 ahli media,Tidak,Tidak,Tidak,–
+5,Muharram dan Aji (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+13,Yasin dkk. (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+14,Priskila dan Putra (2023),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+15,Nabila dan Sakti (2024),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+16,Utomo dkk. (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+17,Roseandree dkk. (2026),AI,Tidak,Tidak,"d = −0,87",Tidak,"Agen acak, MCTS, minimax"
+18,Suyahman dan Hilman (2026),AI,Tidak,Tidak,Tidak,Tidak,Tidak
+19,Nalendra dan Ratnasari (2026),AI,Tidak,Tidak,Tidak,Izin kepala sekolah dan guru,Tidak
+20,Hastuti dkk. (2026),AI,Tidak,Tidak,Tidak,Tidak,Agen berbasis aturan
+21,Primrose dkk. (2023),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+22,Darmawan dan Suranata (2025),AR/VR,Tidak,Ya,"Partial η² 0,3",Tidak,–
+23,Falah dkk. (2025),AR/VR,"3 validator: ahli media, ahli pembelajaran matematika, guru/praktisi (min. 10 tahun mengajar)",Tidak,Tidak,Tidak,–
+24,Faisal dkk. (2026),AR/VR,Tidak,Tidak,Tidak,Tidak,–
+25,Hakim dkk. (2025),AR/VR,3 ahli (bidang tidak dirinci),Tidak,Tidak,Tidak,–
+26,Putri dkk. (2025),AR/VR,"3 pakar: dosen Informatika, dosen Pendidikan Matematika, tokoh adat Luwu",Tidak,Tidak,Tidak,–
+27,Astutik dkk. (2023),AR/VR,Dosen PGSD menyeleksi isi video simulasi permainan,Tidak,Tidak,Tidak,–
+28,Sinaga dkk. (2025),AR/VR,Ahli materi dan ahli media (latar belakang tidak dirinci),Tidak,Tidak,Tidak,–
+29,Mashudi dkk. (2022),Digital,Tidak,Tidak,Tidak,Tidak,–
+30,Yasa dan Yasa (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
+31,Maesaroh (2025),Digital,Ahli materi (dosen Pendidikan Olahraga) dan ahli media (dosen Sistem Informasi),Tidak,Tidak,Tidak,–
+32,Ramadaniati dkk. (2025),Digital,Tidak,Tidak,Tidak,Tidak,–
+33,Hartoko dkk. (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+34,Bukian dkk. (2026),Digital,Tidak,Tidak,Tidak,Persetujuan orang tua,–
+35,Rahmadani dkk. (2026),Digital,Tidak,Tidak,Tidak,Tidak,–
+36,Kurniawati dkk. (2026),Digital,"3 ahli: 2 ahli pendidikan IPA, 1 ahli media pembelajaran",Ya,Tidak,Tidak,–
+37,Mudjid dkk. (2022),Digital,"7 validator: ahli media pembelajaran fisika, ahli materi fisika, 3 guru fisika, 2 rekan sejawat",Tidak,Tidak,Tidak,–
+38,Setiawan dkk. (2024),Digital,Tidak,Tidak,Tidak,Tidak,–
+39,Sucipto dkk. (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
+40,Prayoga dkk. (2022),Digital,"2 dosen ahli media pembelajaran, 2 dosen ahli konten tematik SD, 2 guru",Tidak,Tidak,Tidak,–
+41,Gifani dkk. (2023),Digital,"Ahli bahasa, ahli materi, ahli media, praktisi pendidikan",Tidak,Tidak,Tidak,–
+42,Amani dkk. (2025),Digital,Ahli media dan ahli materi (latar belakang tidak dirinci),Tidak,Tidak,Tidak,–
+43,Amini dkk. (2023),Digital,Tidak,Tidak,Tidak,Tidak,–
+44,Rahmat dkk. (2023),Digital,Tidak,Ya,Tidak,Tidak,–
 ,Jumlah,,13/35,4/35,2/35,2/35,2/7
